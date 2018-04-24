@@ -5,6 +5,7 @@ https://discordapp.com/oauth2/authorize?client_id=416698597921521675&permissions
 
 **V 1.1.1:**  
 \- Fixed setting a new channel and not leaving the old one.
+
 **V 1.1.0:**  
 \+ Added two way messaging with twitch.
 
