@@ -2,6 +2,17 @@ Welcome to the DeStoofWeb wiki!
 
 InviteLink for this bot: 
 https://discordapp.com/oauth2/authorize?client_id=416698597921521675&permissions=67112000&scope=bot
+**V 1.3.0**  
+\+ Added !twitch webhook command - Send a message whenever your twitch channel goes live.  
+\+ Added !settings command - see your servers current settings.  
+\+ You can now optionally specify the channel with !twitch connectchat [channel].  
+\- Removed !resetsettings, !leaveserver and !twitch setchannel - Unnecessary commands.  
+
+\+ Changed command routing again!  
+\+ Added logs for myself :)  
+\+ Added admin command to make bot leave a channel.  
+\+ Started with twitter integration so when you tweet, channel posts tweet.  
+\- Tried to upgrade to .net core 2.1 but failed miserably.  
 
 **V 1.2.0**  
 \+ Added !stats command for your information. Its the old messages command + more!  
