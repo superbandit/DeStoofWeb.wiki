@@ -1,7 +1,7 @@
 Welcome to the DeStoofWeb wiki!
 
 InviteLink for this bot: 
-https://discordapp.com/oauth2/authorize?client_id=416698597921521675&permissions=67112000&scope=bot  
+https://discordapp.com/oauth2/authorize?client_id=416698597921521675&permissions=8&scope=bot  
 
 **V 1.3.0**  
 \+ Added !twitch webhook command - Send a message whenever your twitch channel goes live.  
