@@ -3,6 +3,15 @@ Welcome to the DeStoofWeb wiki!
 InviteLink for this bot: 
 https://discordapp.com/oauth2/authorize?client_id=416698597921521675&permissions=8&scope=bot  
 
+**V 1.4.0**  
+\+ Various internal improvements for future updates.  
+\+ Bot now knows what to do with DM's.  
+\+ Log on guild joining/leaving.  
+
+\+ Faster overall response time.  
+\- Bot now only logs messages that are sent to or from twitch for my db is filling up too fast.  
+\- Fixed not being able to connect to twitch channels with uppercase channel names.
+
 **V 1.3.0**  
 \+ Added !twitch webhook command - Send a message whenever your twitch channel goes live.  
 \+ Added !settings command - see your servers current settings.  
