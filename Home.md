@@ -2,6 +2,11 @@ Welcome to the DeStoofWeb wiki!
 
 InviteLink for this bot: 
 https://discordapp.com/oauth2/authorize?client_id=416698597921521675&permissions=8&scope=bot  
+**V 2.0.0**  
+\+ Added setchannel back for less confusements  
+
+\+ Refactored lots of code and migrated to ravendb!  
+
 **V 1.5.0**  
 \+ Added custom commands! try them out with !createcommand, !customcommands and !deletecommand.  
 \- Removed the !sendmessagesto commands as they were too confusing for what they did.  
