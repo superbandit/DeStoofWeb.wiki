@@ -2,7 +2,7 @@ Welcome to the DeStoofWeb wiki!
 
 InviteLink for this bot: 
 https://discordapp.com/oauth2/authorize?client_id=416698597921521675&permissions=8&scope=bot  
-**V 3.0.0**
+**V 3.0.0**  
 \+ Refactored everything again! Why do i keep doing this?  
 \+ Added some sweet new bot owner commands, You wouldnt care about the details as you cant use them.  
 
